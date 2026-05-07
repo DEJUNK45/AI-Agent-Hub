@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Agent Hub | Kognitika Suite</title>
+    <link rel="icon" type="image/x-icon" href="public/favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true">
+      <symbol id="icon-dashboard" viewBox="0 0 24 24">
+        <path d="M4 13h7V4H4v9Zm0 7h7v-5H4v5Zm9 0h7v-9h-7v9Zm0-16v5h7V4h-7Z" />
+      </symbol>
+      <symbol id="icon-bot" viewBox="0 0 24 24">
+        <path d="M11 2h2v3h4a3 3 0 0 1 3 3v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a3 3 0 0 1 3-3h4V2Zm-4 8a2 2 0 1 0 4 0 2 2 0 0 0-4 0Zm8 0a2 2 0 1 0 4 0 2 2 0 0 0-4 0ZM8 16h8v-2H8v2Z" />
+      </symbol>
+      <symbol id="icon-bank" viewBox="0 0 24 24">
+        <path d="m3 10 9-6 9 6v2H3v-2Zm2 4h3v5H5v-5Zm5 0h3v5h-3v-5Zm5 0h3v5h-3v-5ZM3 21v-2h18v2H3Z" />
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 2 5 5v6c0 5 3 9 7 11 4-2 7-6 7-11V5l-7-3Zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6Z" />
+      </symbol>
+      <symbol id="icon-school" viewBox="0 0 24 24">
+        <path d="m12 3 10 5-10 5L2 8l10-5Zm-6 8.3 2 1v3.2c0 1.9 1.8 3.5 4 3.5s4-1.6 4-3.5v-3.2l2-1V16h2V9.7l-8 4-6-3v.6Z" />
+      </symbol>
+      <symbol id="icon-truck" viewBox="0 0 24 24">
+        <path d="M3 5h12v10h2.1l2-3H21v3h-1a3 3 0 0 1-6 0H9a3 3 0 0 1-6 0H2V7a2 2 0 0 1 1-2Zm13 3v5h1l1.7-2.5L17 8h-1ZM6 16.5A1.5 1.5 0 1 0 6 13a1.5 1.5 0 0 0 0 3.5Zm11 0a1.5 1.5 0 1 0 0-3.5 1.5 1.5 0 0 0 0 3.5Z" />
+      </symbol>
+      <symbol id="icon-brain" viewBox="0 0 24 24">
+        <path d="M9 3a4 4 0 0 0-4 4v.2A4 4 0 0 0 3 11c0 1.1.4 2.1 1.1 2.8A4.5 4.5 0 0 0 8.5 20H11V3H9Zm6 0h-2v17h2.5a4.5 4.5 0 0 0 4.4-6.2A4 4 0 0 0 21 11a4 4 0 0 0-2-3.8V7a4 4 0 0 0-4-4Z" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <path d="m21 19.6-5.2-5.2a7 7 0 1 0-1.4 1.4L19.6 21 21 19.6ZM5 10a5 5 0 1 1 10 0A5 5 0 0 1 5 10Z" />
+      </symbol>
+      <symbol id="icon-bell" viewBox="0 0 24 24">
+        <path d="M12 22a2.5 2.5 0 0 0 2.4-2h-4.8A2.5 2.5 0 0 0 12 22Zm7-6-2-2v-4a5 5 0 0 0-4-4.9V3h-2v2.1A5 5 0 0 0 7 10v4l-2 2v2h14v-2Z" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m9 16.2-3.6-3.6L4 14l5 5L20 8l-1.4-1.4L9 16.2Z" />
+      </symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24">
+        <path d="M3 20 22 12 3 4v6l11 2-11 2v6Z" />
+      </symbol>
+      <symbol id="icon-upload" viewBox="0 0 24 24">
+        <path d="M11 16h2V8l3 3 1.4-1.4L12 4 6.6 9.6 8 11l3-3v8Zm-6 4h14v-2H5v2Z" />
+      </symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24">
+        <path d="M6 2h8l5 5v15H6V2Zm7 1.5V8h4.5L13 3.5ZM8 12h8v-2H8v2Zm0 4h8v-2H8v2Zm0 4h5v-2H8v2Z" />
+      </symbol>
+      <symbol id="icon-user" viewBox="0 0 24 24">
+        <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm-9 9a9 9 0 0 1 18 0H3Z" />
+      </symbol>
+      <symbol id="icon-chart" viewBox="0 0 24 24">
+        <path d="M4 19h16v2H2V3h2v16Zm3-2h3V9H7v8Zm5 0h3V5h-3v12Zm5 0h3v-6h-3v6Z" />
+      </symbol>
+      <symbol id="icon-thumbs-up" viewBox="0 0 24 24">
+        <path d="M2 21h4V9H2v12Zm20-11a2 2 0 0 0-2-2h-6.3l1-4.6.1-.4c0-.4-.2-.9-.5-1.2L13.2 1 7 7.2V19a2 2 0 0 0 2 2h8a2 2 0 0 0 1.8-1.1l3-7.1c.1-.2.2-.5.2-.8v-2Z" />
+      </symbol>
+      <symbol id="icon-thumbs-down" viewBox="0 0 24 24">
+        <path d="M22 3h-4v12h4V3ZM2 14a2 2 0 0 0 2 2h6.3l-1 4.6-.1.4c0 .4.2.9.5 1.2l1.1.8 6.2-6.2V5a2 2 0 0 0-2-2H7a2 2 0 0 0-1.8 1.1l-3 7.1c-.1.2-.2.5-.2.8v2Z" />
+      </symbol>
+    </svg>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigasi utama">
+        <a class="brand" href="#" data-view="overview" aria-label="AI Agent Hub">
+          <img src="public/favicon.ico" alt="" />
+          <span>
+            <strong>AI Agent Hub</strong>
+            <small>Kognitika Suite</small>
+          </span>
+        </a>
+
+        <nav class="nav-group" id="sideNav"></nav>
+
+        <div class="sidebar-footer">
+          <div class="system-pill">
+            <span class="pulse"></span>
+            <span>Core API online</span>
+          </div>
+          <button class="icon-button" type="button" title="Pengaturan" aria-label="Pengaturan">
+            <svg><use href="#icon-dashboard"></use></svg>
+          </button>
+        </div>
+      </aside>
+
+      <div class="main-shell">
+        <header class="topbar">
+          <div class="search-box">
+            <svg><use href="#icon-search"></use></svg>
+            <input id="globalSearch" type="search" placeholder="Cari agent, modul, atau metrik" autocomplete="off" />
+          </div>
+          <div class="topbar-actions">
+            <div class="date-chip">7 Mei 2026</div>
+            <button class="icon-button" type="button" title="Notifikasi" aria-label="Notifikasi">
+              <svg><use href="#icon-bell"></use></svg>
+              <span class="notification-dot"></span>
+            </button>
+            <div class="avatar" aria-label="Admin Enterprise">AD</div>
+          </div>
+        </header>
+
+        <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi cepat"></nav>
+
+        <main id="app" class="content" tabindex="-1"></main>
+      </div>
+    </div>
+  </body>
+</html>
